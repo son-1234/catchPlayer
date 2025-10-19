@@ -1,0 +1,4 @@
+name: catch_Player
+version: '1.0'
+main: son.catch_Player.Main
+api-version: '1.21'
